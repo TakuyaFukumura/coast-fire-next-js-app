@@ -29,7 +29,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "jest": "^30.5.2",
-    "jest-environment-jsdom": "^30.5.0",
+    "jest-environment-jsdom": "^30.5.2",
     "tailwindcss": "^4",
     "ts-jest": "^29.4.16",
     "typescript": "^6"
